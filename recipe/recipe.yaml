@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: spikeinterface
-  version: "0.106.0"
+  version: "0.106.1"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/spikeinterface-${{ version }}.tar.gz
-  sha256: 56a10323eb60223ff5da5d333e591cf205dca638f8ff9f0214056287319a6185
+  sha256: 2199b3ce8a9f62fe3ee3a655668eacfeaddb4d7c6b556ffd7509ddcd8804c832
 
 build:
   number: 0
